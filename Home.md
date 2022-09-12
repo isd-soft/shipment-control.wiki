@@ -1,7 +1,7 @@
 ### Contents:
 * Introduction
 * Why Shipment Control
-* See the [Functional Requirements]
+* See the [Functional Requirements] (https://github.com/isd-soft/shipment-control/wiki/Functional-Requirements)
 * See the [Non-Functional Requirements]
 * See the [Project Backlog]
 * See the [Getting Started]
