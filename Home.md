@@ -1,7 +1,7 @@
 ### Contents:
 * Introduction
 * Why Shipment Control
-* See the 
+* See the Functional Requirements
 * See the [Non-Functional Requirements]
 * See the [Project Backlog]
 * See the [Getting Started]
