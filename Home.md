@@ -3,8 +3,6 @@
 * Why Shipment Control
 * See the [Functional Requirements](https://github.com/isd-soft/shipment-control/wiki/Functional-Requirements)
 * See the [Non-Functional Requirements](https://github.com/isd-soft/shipment-control/wiki/Non-Functional-Requirements)
-* See the Project Backlog
-* See the Getting Started
 * See the [Viewpoint catalogue](https://github.com/isd-soft/shipment-control/wiki/ViewPoints-Catalogue)
 
 ### Introduction
