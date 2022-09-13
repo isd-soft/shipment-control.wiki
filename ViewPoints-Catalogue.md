@@ -11,7 +11,8 @@ Here you can see some of the viewpoints implemented during Documentation session
 ![Screenshot_1](https://user-images.githubusercontent.com/105589952/189876577-ca5d5543-f70d-4f36-af96-af0007431cd0.png)
 
 **2. Class Domain View**
-![aaazazaza](https://user-images.githubusercontent.com/105589952/189884666-330f9cc6-2c8b-4635-a4e9-477131e624b2.png)
+![1q11q2w3ew3](https://user-images.githubusercontent.com/105589952/189885739-1231aff1-5156-49f6-8ece-440041b109a9.png)
+
 
 
 
