@@ -1,4 +1,4 @@
-**Welcome to ViewPoints area!**
+## **Welcome to ViewPoints area!**
 
 Here you can see some of the viewpoints implemented during Documentation session.
 
