@@ -4,7 +4,7 @@ Here you can see some of the viewpoints implemented during Documentation session
 
 ## **Functional viewpoint**
 
-Back - end functional viewpoint
+**Back - end functional viewpoint**
 
 ![sssssssssssss](https://user-images.githubusercontent.com/105589952/189904325-95acdf5d-324b-4486-b729-9dd905a0b58c.png)
 
