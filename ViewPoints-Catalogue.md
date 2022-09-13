@@ -2,7 +2,7 @@
 
 Here you can see some of the viewpoints implemented during Documentation session.
 
-**## Functional viewpoint**
+## **Functional viewpoint**
 
 Back - end functional viewpoint
 
