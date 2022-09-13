@@ -7,6 +7,7 @@ Here you can see some of the viewpoints implemented during Documentation session
 
 **Informational Viewpoint.**
  1. Class Repository View.
-![Screenshot_1](https://user-images.githubusercontent.com/105589952/189875723-5e9b0e26-89d0-4975-b244-ef06f5c74276.png)
+![image](https://user-images.githubusercontent.com/105589952/189876081-36f955c8-4a04-40ab-a949-0c34903530ce.png)
+
 
 
