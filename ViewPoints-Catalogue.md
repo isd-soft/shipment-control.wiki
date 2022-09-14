@@ -4,6 +4,10 @@ Here you can see some of the viewpoints implemented during Documentation session
 
 ## **Functional viewpoint**
 
+**Use Case Diagram**
+
+![SCSCSCSCSCSC](https://user-images.githubusercontent.com/105589952/190091229-dc6e3794-45de-4e24-a858-ef3460a5a99b.png)
+
 **Back - end functional viewpoint**
 
 ![sssssssssssss](https://user-images.githubusercontent.com/105589952/189904325-95acdf5d-324b-4486-b729-9dd905a0b58c.png)
