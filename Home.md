@@ -2,6 +2,7 @@
 * Introduction
 * Is Shipment Control a real deal?
 * See the [Functional Requirements](https://github.com/isd-soft/shipment-control/wiki/Functional-Requirements)
+* See the [Information Viewpoint](https://github.com/isd-soft/shipment-control/wiki/Information-Viewpoint)
 * See the [Non-Functional Requirements](https://github.com/isd-soft/shipment-control/wiki/Non-Functional-Requirements)
 * See the [Viewpoint catalogue](https://github.com/isd-soft/shipment-control/wiki/ViewPoints-Catalogue)
 
